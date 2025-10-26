@@ -1,0 +1,6 @@
+C:\Users\Usuário\Desktop\Curso Full Stack SENAI\UC15- Testes de Back-End\Teste_clone\Atividade-xUnit\atividade_imc_xunit\obj\Release\net6.0\atividade_imc_xunit.csproj.AssemblyReference.cache
+C:\Users\Usuário\Desktop\Curso Full Stack SENAI\UC15- Testes de Back-End\Teste_clone\Atividade-xUnit\atividade_imc_xunit\obj\Release\net6.0\atividade_imc_xunit.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuário\Desktop\Curso Full Stack SENAI\UC15- Testes de Back-End\Teste_clone\Atividade-xUnit\atividade_imc_xunit\obj\Release\net6.0\atividade_imc_xunit.AssemblyInfoInputs.cache
+C:\Users\Usuário\Desktop\Curso Full Stack SENAI\UC15- Testes de Back-End\Teste_clone\Atividade-xUnit\atividade_imc_xunit\obj\Release\net6.0\atividade_imc_xunit.AssemblyInfo.cs
+C:\Users\Usuário\Desktop\Curso Full Stack SENAI\UC15- Testes de Back-End\Teste_clone\Atividade-xUnit\atividade_imc_xunit\obj\Release\net6.0\atividade_imc_xunit.csproj.CoreCompileInputs.cache
+C:\Users\Usuário\Desktop\Curso Full Stack SENAI\UC15- Testes de Back-End\Teste_clone\Atividade-xUnit\atividade_imc_xunit\obj\Release\net6.0\atividade_imc_xunit.sourcelink.json
